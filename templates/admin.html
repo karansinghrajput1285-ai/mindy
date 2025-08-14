@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/admin.css') }}">
+</head>
+<body>
+    <h1>Welcome, Admin!</h1>
+    <button onclick="logout()">Logout</button>
+    <h2>Add a New Game</h2>
+    <form action="/upload_game" method="POST" enctype="multipart/form-data" id="upload-form">
+        <input type="text" name="game_name" placeholder="Game Name" required><br><br>
+    
+        <label>Upload HTML File:</label><br>
+        <input type="file" name="html_file" accept=".html" required><br><br>
+    
+        <label>Upload CSS File:</label><br>
+        <input type="file" name="css_file" accept=".css" required><br><br>
+    
+        <label>Upload JS File:</label><br>
+        <input type="file" name="js_file" accept=".js" required><br><br>
+    
+        <label>Upload Thumbnail Image (JPG only):</label><br>
+        <input type="file" name="image" accept=".jpg" required><br><br>
+    
+        <button type="submit">Upload Game</button>
+    </form>
+    
+
+    <script src="{{ url_for('static', filename='script/admin.js') }}"></script>
+</body>
+</html>

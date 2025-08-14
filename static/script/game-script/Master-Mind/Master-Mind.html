@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mastermind Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎯 Mastermind - Code Breaker</h1>
+  <button id="how-to-play-btn">❓ How to Play</button>
+  <div id="difficulty-select">
+    <label>Choose Difficulty:</label>
+    <select id="difficulty" onchange="startGame()">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard" selected>Hard</option>
+    </select>
+    <button onclick="startGame()">🔁 Restart Game</button>
+  </div>
+  
+
+  <div id="color-options"></div>
+
+  <div id="player-guess"></div>
+
+  <button id="submit-guess-btn" onclick="submitGuess()">Submit Guess</button>
+
+  <p>Attempts Left: <span id="attempt-count"></span></p>
+
+  <div id="feedback"></div>
+
+  <div id="toast-container"></div>
+  <div id="how-to-play-modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>How to Play Master Mind</h2>
+      <ol>
+        <li><strong>Objective:</strong> Guess the secret 4-color code in 10 attempts or less.</li>
+        <li><strong>Gameplay:</strong> Select colors from the palette to form your guess, then click "Submit Guess".</li>
+        <li><strong>Feedback:</strong> After each guess, you'll get hints:
+          <ul style="margin-top: 8px;">
+            <li>Correct color in correct position</li>
+            <li>Correct color but wrong position</li>
+          </ul>
+        </li>
+        <li><strong>Difficulty Levels:</strong>
+          <ul style="margin-top: 8px;">
+            <li>Easy: 4 possible colors</li>
+            <li>Medium: 5 possible colors</li>
+            <li>Hard: 6 possible colors</li>
+          </ul>
+        </li>
+        <li><strong>Tips:</strong> Use the feedback to eliminate possibilities and narrow down the code!</li>
+      </ol>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

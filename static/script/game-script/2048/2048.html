@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2048 Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>2048</h1>
+    <div class="score-container">
+      <span>Score: </span>
+      <span id="score">0</span>
+    </div>
+    <div class="grid"></div>
+    <div class="game-over">Game Over!</div>
+    <div class="game-win">You Win!</div>
+    <div class="buttons">
+      <button id="how-to-play-btn">How to Play</button>
+      <button id="auto-play-btn">Start Auto-Play</button>
+      <button id="restart-btn">Restart</button>
+    </div>
+  </div>
+
+  <!-- How to Play Modal -->
+  <div id="how-to-play-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2>How to Play 2048</h2>
+      <ol>
+        <li>Use <strong>arrow keys</strong> (↑, ↓, ←, →) to move the tiles</li>
+        <li>When two tiles with the same number touch, they <strong>merge into one</strong>!</li>
+        <li>After each move, a new tile (either 2 or 4) appears</li>
+        <li>Try to create a tile with the value <strong>2048</strong> to win!</li>
+        <li>The game ends when there are no more valid moves</li>
+      </ol>
+      <div class="keyboard-image">
+        <p>Use these keys to play:</p>
+        <div class="key">↑</div>
+        <div class="key-row">
+          <div class="key">←</div>
+          <div class="key">↓</div>
+          <div class="key">→</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

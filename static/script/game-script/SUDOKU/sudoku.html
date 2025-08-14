@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="sodoku.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Sudoku</h1>
+        <div class="controls">
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+            <button id="new-game">New Game</button>
+            <button id="check">Check Solution</button>
+            <button id="solve">Solve Puzzle</button>
+            <button id="how-to-play">How to Play</button>
+        </div>
+        <div id="board" class="sudoku-board"></div>
+        <div id="message" class="message"></div>
+        <div class="number-selector">
+            <button class="num-btn" data-number="1">1</button>
+            <button class="num-btn" data-number="2">2</button>
+            <button class="num-btn" data-number="3">3</button>
+            <button class="num-btn" data-number="4">4</button>
+            <button class="num-btn" data-number="5">5</button>
+            <button class="num-btn" data-number="6">6</button>
+            <button class="num-btn" data-number="7">7</button>
+            <button class="num-btn" data-number="8">8</button>
+            <button class="num-btn" data-number="9">9</button>
+            <button class="num-btn" data-number="0">Clear</button>
+        </div>
+    </div>
+
+    <!-- How to Play Modal -->
+    <div id="instructions-modal" class="instructions-overlay">
+        <div class="instructions-container">
+            <h2>How to Play Sudoku</h2>
+            <div class="instructions-content">
+                <p><strong>Objective:</strong> Fill the 9×9 grid with digits so that each column, each row, and each of the nine 3×3 subgrids contain all of the digits from 1 to 9.</p>
+                
+                <h3>Game Rules:</h3>
+                <ul>
+                    <li>Each row must contain all digits from 1-9 without repetition</li>
+                    <li>Each column must contain all digits from 1-9 without repetition</li>
+                    <li>Each 3×3 box must contain all digits from 1-9 without repetition</li>
+                    <li>The puzzle starts with some cells pre-filled (in orange)</li>
+                    <li>You cannot change the pre-filled numbers</li>
+                </ul>
+                
+                <h3>Controls:</h3>
+                <ul>
+                    <li>Click on an empty cell to select it</li>
+                    <li>Click a number button (1-9) to fill the selected cell</li>
+                    <li>Click "Clear" to remove a number from the selected cell</li>
+                    <li>Use "Check Solution" to verify your progress</li>
+                    <li>"New Game" starts a fresh puzzle</li>
+                    <li>"Solve Puzzle" reveals the complete solution</li>
+                </ul>
+            </div>
+            <button class="game-btn close-instructions">Got It!</button>
+        </div>
+    </div>
+
+    <script src="sodoku.js"></script>
+</body>
+</html>

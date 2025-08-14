@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Matrix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Memory Matrix</h1>
+        <button id="how-to-play-btn">❓ How to Play</button>
+        <div class="game-info">
+            <div>Level: <span id="level">1</span></div>
+            <div>Score: <span id="score">0</span></div>
+            <div>Lives: <span id="lives">3</span></div>
+        </div>
+        <div class="grid" id="grid"></div>
+        <div class="controls">
+            <button id="start-btn">Start Game</button>
+            <button id="next-btn" disabled>Next Level</button>
+        </div>
+        <div id="message" class="message"></div>
+
+        <div class="result-overlay" id="result-overlay">
+            <div class="result-title" id="result-title">Game Over!</div>
+            <div class="final-score">Final Score: <span id="final-score">0</span></div>
+            <button class="restart-btn" id="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <div id="how-to-play-modal">
+        <div class="modal-content">
+          <span class="close-modal">&times;</span>
+          <h2>How to Play Memory Matrix</h2>
+          <ol>
+            <li><strong>Objective:</strong> Remember and repeat the highlighted pattern.</li>
+            <li><strong>Gameplay:</strong>
+              <ul>
+                <li>Watch the highlighted cells</li>
+                <li>Click the same cells in order when it's your turn</li>
+              </ul>
+            </li>
+            <li><strong>Progression:</strong>
+              <ul>
+                <li>Pattern gets longer each level</li>
+                <li>Grid grows every 3 levels (up to 6x6)</li>
+              </ul>
+            </li>
+            <li><strong>Scoring:</strong>
+              <ul>
+                <li>+10 points per level completed</li>
+                <li>3 lives total</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    <script src="script.js"></script>
+</body>
+</html>

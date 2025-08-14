@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Connect Four</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    
+  <h1 id="heading">🟡🔴 Connect Four 🔴🟡</h1>
+  
+  <div id="controls">
+    <select id="mode">
+      <option value="pvp">Player vs Player</option>
+      <option value="pvc">Player vs Computer</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="easy">Easy Bot</option>
+      <option value="medium">Medium Bot</option>
+      <option value="hard">Hard Bot</option>
+    </select>
+
+    <button id="restart">🔄 Restart</button>
+    <button id="undo">↩️ Undo</button>
+    
+    </div>
+    <button id="how-to-play-btn">❓ How to Play</button>
+    <div id="board"></div>
+
+  <div id="toast"></div>
+  
+  <div id="how-to-play-modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2>How to Play Connect Four</h2>
+    <ol>
+      <li><strong>Objective:</strong> Connect 4 discs vertically, horizontally, or diagonally.</li>
+      <li><strong>Gameplay:</strong> 
+        <ul>
+          <li>Take turns dropping discs into columns</li>
+          <li>Click a column to place your disc</li>
+        </ul>
+      </li>
+      <li><strong>Modes:</strong>
+        <ul>
+          <li>Player vs Player (PvP)</li>
+          <li>Player vs Computer (3 difficulty levels)</li>
+        </ul>
+      </li>
+      <li><strong>Controls:</strong>
+        <ul>
+          <li>🔄 Restart - New game</li>
+          <li>↩️ Undo - Take back last move</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</div>
+<div id="scoreboard">
+  <p>🔴 Player 1: <span id="score1">0</span> | 🟡 Player 2: <span id="score2">0</span></p>
+</div>
+
+<script src="script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

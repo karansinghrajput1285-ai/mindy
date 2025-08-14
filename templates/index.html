@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Games</title>
+    <link rel="stylesheet" href="static/style/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 style="font-size: 50px;">Welcome to Mindy</h1>
+            <div class="header-content">
+                <button class="home_menu" onclick="returnToGames()">HOME</button>
+                 <button class="home_menu" onclick="showProjectInfo()">INFO</button>
+                 <div class="search_bar">
+                     <input type="search" placeholder="Search" id="game-search">
+                     <button class="home_menu" onclick="filterGames(document.getElementById('game-search').value)">Search</button>
+                 </div>
+                     <button class="signin-btn" onclick="log_in_page()">Sign In</button>
+            </div>
+    </header>
+    <div id="login-form" style="display: none; margin: 20px;">
+        <h2>Admin Login</h2>
+        <form action="/login" method="POST">
+          <input type="text" name="email" placeholder="Email or Username" required><br><br>
+          <input type="password" name="password" placeholder="Password" required><br><br>
+          <button type="submit">Login</button>
+        </form>
+                
+      </div>
+      
+
+    <section>
+        <button id="add-game-btn" style="display: none;" onclick="showAddGameForm()">Add Game</button>
+
+        <div class="games-container js-game-container">
+           <!--game card area-->
+        </div>
+    </section>
+
+    <footer>
+        <!-- Developer details here -->
+    </footer>
+    <div id="add-game-form" style="display: none; margin: 20px;">
+        <h2>Add New Game</h2>
+        <form action="/upload_game" method="POST" enctype="multipart/form-data">
+          <input type="text" name="game_name" placeholder="Game Name" required><br><br>
+          <input type="file" name="html_file" accept=".html" required><br><br>
+          <input type="file" name="css_file" accept=".css" required><br><br>
+          <input type="file" name="js_file" accept=".js" required><br><br>
+          <input type="file" name="image" accept=".jpg" required><br><br>
+          <button type="submit">Upload Game</button>
+        </form>
+      </div>
+    <script>
+        const dynamicGameCard = {{ games|safe }};
+    </script>
+    
+    <script src="static/script/my_js.js"></script>
+</body>
+</html>

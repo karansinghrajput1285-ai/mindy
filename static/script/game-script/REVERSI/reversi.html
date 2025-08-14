@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reversi Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Reversi</h1>
+
+  <div id="controls">
+    <label for="mode">Game Mode:</label>
+    <select id="mode">
+      <option value="pvp">Player vs Player</option>
+      <option value="pvc">Player vs Computer</option>
+    </select>
+
+    <label for="difficulty" id="difficulty-label">Difficulty:</label>
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button id="restart">Restart</button>
+    <button id="undo">Undo</button>
+  </div>
+
+  <div id="info">
+    <pre id="count">Current Turn: <span id="current-player">Black</span>   |   Black: <span id="black-count">2</span> | White: <span id="white-count">2</span></pre>
+  </div>
+
+  <div id="game"></div>
+
+  <div id="toast"></div>
+  <!-- How to Play Button -->
+<button id="howToPlayBtn">How to Play</button>
+
+<!-- Modal -->
+<div id="howToPlayModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>How to Play Reversi</h2>
+    <p>
+      Reversi is a two-player game. The objective is to have the majority of your colored disks on the board by the end of the game.
+    </p>
+    <ul style="text-align:left">
+      <li>Black always plays first.</li>
+      <li>Place a disk so that it sandwiches your opponent’s disks in any direction.</li>
+      <li>The sandwiched disks flip to your color.</li>
+      <li>If a player has no valid moves, their turn is skipped.</li>
+      <li>The game ends when no more valid moves exist for both players.</li>
+    </ul>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
